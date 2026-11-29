@@ -4,7 +4,9 @@ Sapiens is a hand-drawn, all-caps caveman-style font with Croatian letters.
 
 1. Extract `Sapiens-Font.zip`.
 2. On Windows, right-click each `.otf` file and choose **Install**.
-3. Open or restart Word and select **Sapiens v3**.
+3. Open or restart Word and select **Sapiens**.
+
+If you already have **Sapiens v3** installed, close Word and remove that family under **Settings → Personalization → Fonts** before installing the new files.
 
 ## Preview
 

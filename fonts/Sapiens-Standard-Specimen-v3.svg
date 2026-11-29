@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1240" height="1540" viewBox="0 0 1240 1540">
-  <title>Sapiens v3 · All-caps Regular and Bold type specimen</title>
+  <title>Sapiens · All-caps Regular and Bold type specimen</title>
   <desc>Both uppercase and lowercase input display as capitals. The comparison uses either ordinary I or Spearhead I via ss01. Uppercase and lowercase Latin and Croatian letters, digraphs, three cases of two names, and a reading sample. Inkscape layers: Layout holds the labels. Reference outlines display the baseline without the font. To try another typeface, hide Reference outlines and show Editable samples. Select a weight group and change its font family. The sample strings, positions, sizes and line breaks are shared between both layers. The final section compares ordinary I and Spearhead I (ss01) in both weights.</desc>
   <g inkscape:groupmode="layer" inkscape:label="Layout and labels" id="layout">
     <rect x="0" y="0" width="1240" height="1540" fill="#fbfaf6" />
-    <text x="50" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="600" fill="#21201d" text-anchor="start" letter-spacing="0">Sapiens v3</text>
-    <text x="1190" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#645e54" text-anchor="end" letter-spacing="0">Type specimen   /   v3.000</text>
+    <text x="50" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="600" fill="#21201d" text-anchor="start" letter-spacing="0">Sapiens</text>
+    <text x="1190" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#645e54" text-anchor="end" letter-spacing="0">Type specimen   /   v3.001</text>
     <path d="M50 81 L1190 81" stroke="#d3cdc0" fill="none" />
     <text x="50" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#954a35" text-anchor="start" letter-spacing="0">Regular</text>
     <text x="650" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#954a35" text-anchor="start" letter-spacing="0">Bold</text>
@@ -100,7 +100,7 @@
     <text x="650" y="1433" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#954a35" font-weight="600" text-anchor="start">Bold · Ordinary I</text>
     <text x="920" y="1433" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#954a35" font-weight="600" text-anchor="start">Bold · Spearhead I</text>
   </g>
-  <g inkscape:groupmode="layer" inkscape:label="Reference outlines · Sapiens v3" id="outlines">
+  <g inkscape:groupmode="layer" inkscape:label="Reference outlines · Sapiens" id="outlines">
     <g inkscape:label="Regular" fill="#21201d">
       <g aria-label="A" data-sample="alphabet" transform="translate(66.9710,268) scale(0.046000,-0.046000)">
         <title>A</title>
@@ -947,7 +947,7 @@
     </g>
   </g>
   <g inkscape:groupmode="layer" inkscape:label="Editable samples · choose another font" id="editable" style="display:none">
-    <g inkscape:label="Regular" font-family="Sapiens v3" font-weight="400" fill="#21201d">
+    <g inkscape:label="Regular" font-family="Sapiens" font-weight="400" fill="#21201d">
       <text xml:space="preserve" data-sample="alphabet" x="79" y="268" font-size="46" text-anchor="middle">A</text>
       <text xml:space="preserve" data-sample="alphabet" x="79" y="311" font-size="46" text-anchor="middle">a</text>
       <text xml:space="preserve" data-sample="alphabet" x="147" y="268" font-size="46" text-anchor="middle">B</text>
@@ -1024,7 +1024,7 @@
       <text x="50" y="1509" font-size="68" text-anchor="start" data-sample="alternate">SAP<tspan style="font-feature-settings:&quot;ss01&quot; 0">I</tspan>ENS</text>
       <text x="320" y="1509" font-size="68" text-anchor="start" data-sample="alternate">SAP<tspan style="font-feature-settings:&quot;ss01&quot; 1">I</tspan>ENS</text>
     </g>
-    <g inkscape:label="Bold" font-family="Sapiens v3" font-weight="700" fill="#21201d">
+    <g inkscape:label="Bold" font-family="Sapiens" font-weight="700" fill="#21201d">
       <text xml:space="preserve" data-sample="alphabet" x="679" y="268" font-size="46" text-anchor="middle">A</text>
       <text xml:space="preserve" data-sample="alphabet" x="679" y="311" font-size="46" text-anchor="middle">a</text>
       <text xml:space="preserve" data-sample="alphabet" x="747" y="268" font-size="46" text-anchor="middle">B</text>

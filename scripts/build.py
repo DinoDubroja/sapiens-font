@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 MASTERS = ROOT / "sources" / "v2.1"
 APPROVED = ROOT / "fonts"
 OUTPUT = ROOT / "build"
-FAMILY = "Sapiens v3"
-VERSION = "3.000"
+FAMILY = "Sapiens"
+VERSION = "3.001"
 WEIGHTS = {"Regular": 400, "Bold": 700}
 SPACE_WIDTH = 300
 C_GAIN = 80
@@ -31,7 +31,7 @@ SPECIMEN = "Sapiens-Standard-Specimen-v3.svg"
 TEMPLATE = MASTERS / "Sapiens-Standard-Specimen-v2.1.svg"
 ARCHIVE = "Sapiens-Font.zip"
 # This OpenType timestamp is part of the approved v3 binaries.
-RELEASE_MODIFIED = 3_878_582_100
+RELEASE_MODIFIED = 3_878_755_200
 SVG = "{http://www.w3.org/2000/svg}"
 INK = "{http://www.inkscape.org/namespaces/inkscape}"
 ET.register_namespace("", SVG[1:-1])
@@ -222,7 +222,7 @@ def make_all_caps(font):
 
 
 def filename(style):
-    return f"Sapiens-v3-{style}.otf"
+    return f"Sapiens-{style}.otf"
 
 
 def rename(font, style):
@@ -281,8 +281,14 @@ def verify(original, revised, style):
         assert new_glyphs["I"].width == new_glyphs[GLYPH].width == 404
         assert GLYPH not in new_cmap.values()
         assert new_glyphs["space"].width == SPACE_WIDTH
-        assert new["name"].getDebugName(1) == FAMILY
-        assert new["name"].getDebugName(2) == style
+        names = new["name"]
+        assert names.getDebugName(1) == names.getDebugName(16) == FAMILY
+        assert names.getDebugName(2) == names.getDebugName(17) == style
+        assert names.getDebugName(5) == f"Version {VERSION}"
+        assert names.getDebugName(6) == revised.stem
+        cff = new["CFF "].cff
+        assert cff.fontNames == [revised.stem]
+        assert cff.topDictIndex[0].FamilyName == FAMILY
         assert new["OS/2"].usWeightClass == WEIGHTS[style]
         c_height = bounds(new_glyphs["C"])[3] - bounds(new_glyphs["C"])[1]
         print(f"{style}: 31 capital pairs, C height {c_height:.1f}, 300-unit space and ss01 verified.")
@@ -330,7 +336,7 @@ def build_specimen():
         if item.text == "Sapiens":
             item.text = FAMILY
         elif item.text and "v2.1" in item.text:
-            item.text = item.text.replace("v2.1", "v3.000")
+            item.text = item.text.replace("v2.1", f"v{VERSION}")
 
     outlines = root.find(f"{SVG}g[@id='outlines']")
     outlines.set(INK + "label", f"Reference outlines · {FAMILY}")
